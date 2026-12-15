@@ -4,7 +4,6 @@ from odoo import api, exceptions, fields, models
 
 
 class Partner(models.Model):
-    _name = "res.partner"
     _inherit = "res.partner"
 
     @api.constrains("dni")

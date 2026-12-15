@@ -4,7 +4,6 @@ from odoo import api, exceptions, fields, models
 
 
 class Partner(models.Model):
-    _name = "res.partner"
     _inherit = "res.partner"
 
     __check_cuit_re = re.compile(r"([0-9]{2}\-[0-9]{8}\-[0-9]{1})$", re.IGNORECASE)
